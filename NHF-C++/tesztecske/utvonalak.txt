@@ -1,0 +1,3 @@
+Budapest,Debrecen,230,3
+Debrecen,Nyíregyháza,50,1
+Miskolc,Eger,70,2
